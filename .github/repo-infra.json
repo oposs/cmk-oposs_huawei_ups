@@ -10,5 +10,6 @@
   ],
   "release_assets": [
     "oposs_huawei_ups-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Power"
 }
