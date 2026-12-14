@@ -1,6 +1,6 @@
 # Copyright (C) 2025 OETIKER+PARTNER AG - License: GNU General Public License v2
 
-"""Metric translations for the legacy oegig huawei_ups plugin -> oposs_huawei_ups.
+"""Metric translations for the legacy huawei_ups plugin -> oposs_huawei_ups.
 
 The old plugin emitted generic metric names (``temperature``, ``voltage``,
 ``current``, ``frequency``, ``percentage``, ``power``, ``humidity``,

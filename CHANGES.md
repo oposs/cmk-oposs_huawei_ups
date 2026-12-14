@@ -97,7 +97,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   data orphaned in the per-service directories. After upgrading and
   reloading (`cmk -R` / `omd restart apache`), graphs of the new
   `oposs_huawei_*` services on hosts that previously ran the legacy
-  oegig plugin will show one continuous line spanning the pre- and
+  plugin will show one continuous line spanning the pre- and
   post-upgrade history.
 
 ## 0.2.0 - 2026-04-27
@@ -112,7 +112,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## 0.1.0 - 2026-03-04
 ### New
-- Initial migration from oegig-plugins to Checkmk 2.3.x v2 API
+- Initial migration from the legacy plugin to Checkmk 2.3.x v2 API
 - Data-driven architecture: targets list + closure generates ~34 check plugins
 - Graphing definitions for all metric types (temperature, voltage, current,
   frequency, power, load, battery capacity, backup time, humidity)

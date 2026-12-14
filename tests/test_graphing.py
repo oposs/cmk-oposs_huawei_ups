@@ -1,6 +1,6 @@
 """Metric names: prefixed, declared, and translated from the legacy plugin.
 
-The legacy oegig huawei_ups plugin wrote generic metric names (temperature,
+The legacy huawei_ups plugin wrote generic metric names (temperature,
 voltage, ...) into the same per-service RRD directories, because the service
 names did not change. The translations map those names onto the prefixed
 metrics, keyed on the check commands the services run today.
