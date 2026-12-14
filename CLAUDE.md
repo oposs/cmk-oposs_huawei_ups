@@ -1,7 +1,7 @@
 # cmk-oposs_huawei_ups
 
 Checkmk SNMP plugin for Huawei UPS2000 systems.
-Migrated from oegig-plugins to Checkmk 2.3.x v2 API.
+Migrated from a legacy plugin to Checkmk 2.3.x v2 API.
 
 ## Components
 
